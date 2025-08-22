@@ -18,3 +18,11 @@ module "rds" {
   sg_id       = module.sg.sg_id
   subnet_ids = [module.vpc.public_subnet_a_id, module.vpc.public_subnet_b_id]
 }
+
+output "rds_endpoint" {
+  value = module.rds.rds_endpoint
+}
+output "rds_port" {
+  value = module.rds.rds_port
+}
+
